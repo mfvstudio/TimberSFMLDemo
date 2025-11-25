@@ -1,0 +1,6 @@
+### Timber!!
+
+This is an implementation of a classic game called Timber. I followed the first project tutorial from the book
+"Beginning C Game Programming 3rd edition" by Pakt publishing. This version is fairly the same as in the book
+but I created an AssetLoader class to fetch and load textures before creating sprites with them. This project is
+mainly practice with SFML.
